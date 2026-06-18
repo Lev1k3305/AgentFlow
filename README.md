@@ -1,36 +1,96 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AgentFlow 🚀
 
-## Getting Started
+![Banner](https://raw.githubusercontent.com/zakis/agentflow/main/.github/banner.png)
 
-First, run the development server:
+**AgentFlow** – a sleek, AI‑driven multi‑agent playground built with **Next.js 14** and **React**. It lets you type a task, spin up a team of specialized agents (Planner, Developer, Reviewer), and watch the whole pipeline in realtime with gorgeous glass‑morphism UI and subtle micro‑animations.
+
+---
+
+## ✨ Features
+
+- **Dynamic multi‑agent workflow** – planner breaks down tasks, developer writes code, reviewer refines it.
+- **Live collaborative chat** – see thoughts, events and messages as they happen.
+- **Beautiful UI** – glass panels, gradient accents, animated icons, and a glowing empty‑state.
+- **Responsive design** – works on desktop and mobile.
+- **Instant deploy** – one‑click Vercel deployment.
+- **Extensible** – add new agents or replace existing ones with just a few lines.
+
+---
+
+## 🛠️ Tech Stack
+
+- **Next.js 14** (app router, turbopack)
+- **TypeScript**
+- **React 18** with hooks
+- **Tailwind‑free CSS** – handcrafted stylesheet with custom animations (`animate-float`, `animate-spin-slow`, `animate-pulse-dot`).
+- **Supabase** for optional persistence (demo only).
+
+---
+
+## 🚀 Getting Started
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+# Clone the repo
+git clone https://github.com/zakis/agentflow.git
+cd agentflow
+
+# Install dependencies
+npm install   # or yarn, pnpm, bun
+
+# Run the dev server
+npm run dev   # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The app will automatically reload when you edit `src/app/page.tsx` or any component.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📦 Build & Deploy
 
-## Learn More
+```bash
+# Create an optimized production build
+npm run build
 
-To learn more about Next.js, take a look at the following resources:
+# Preview the production build locally
+npm start
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Deploy to **Vercel** with a single click:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+[![Deploy to Vercel](https://vercel.com/button)](https://vercel.com/new?utm_source=github&utm_medium=readme&utm_campaign=deploy-button)
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📂 Project Structure
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```
+├─ src/                # React components & pages
+│   ├─ app/            # Next.js app router (page.tsx, layout.tsx)
+│   └─ lib/            # Helper utilities (supabase, band, etc.)
+├─ agents/             # Agent implementations (planner, developer, reviewer)
+├─ public/             # Static assets (icons, favicon)
+├─ next.config.ts      # Custom turbopack root config
+├─ globals.css         # Global CSS with animations
+└─ README.md           # You are reading it!
+```
+
+---
+
+## 🤝 Contributing
+
+1. Fork the repository.
+2. Create a new branch (`git checkout -b feature/awesome-feature`).
+3. Make your changes and ensure the UI still looks premium.
+4. Submit a Pull Request – we love clean code and gorgeous designs!
+
+---
+
+## 📄 License
+
+MIT © 2026 **Zakis** – feel free to use, remix, and ship your own AI‑agent UI.
+
+---
+
+## 🙋‍♀️ Need Help?
+
+Open an issue or ping me on **GitHub Discussions**. Happy hacking!
